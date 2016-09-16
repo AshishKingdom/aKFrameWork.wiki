@@ -1,7 +1,7 @@
 # Welcome to aKFrameWork Wiki
 ***
 ## Contents
-* [Getting Started](#)
+* [Getting Started](/Getting_Started)
 * [Checking Demos](#)
 * [Creating Your First Project](#)
 <br>
